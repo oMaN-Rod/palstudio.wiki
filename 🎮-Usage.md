@@ -1,5 +1,3 @@
-# 🎮 Usage
-
 To use PALWorld Save Pal, follow these steps:
 
 ## Prepare your save files
