@@ -1,5 +1,3 @@
-# Presets
-
 All items contained in these presets have been tested and are known to work.
 
 ## Player Inventory
