@@ -1,4 +1,4 @@
-To use PALWorld Save Pal, follow these steps:
+To use Palworld Save Pal, follow these steps:
 
 ## Prepare your save files
 
