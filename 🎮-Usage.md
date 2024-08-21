@@ -57,7 +57,7 @@ To use PALWorld Save Pal, follow these steps:
 
 ## Using Presets
 
-Palworld Save Pal comes with a few presets to help you get started. Presets are a collection of items that you can apply to players. A list of available presets can be found [here](./Presets.md).
+Palworld Save Pal comes with a few presets to help you get started. Presets are a collection of items that you can apply to players. A list of available presets can be found [here](https://github.com/oMaN-Rod/palworld-save-pal/wiki/Presets).
 
 To use a preset, follow these steps:
 
