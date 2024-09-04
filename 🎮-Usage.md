@@ -22,6 +22,22 @@ To use Palworld Save Pal, follow these steps:
 
 ## Editing Pals
 
+### NEW!!
+
+One click max:
+
+https://github.com/user-attachments/assets/774a55e9-a63f-4972-ab5f-d91f20985489
+
+Delete and Add:
+
+https://github.com/user-attachments/assets/bf23ca4a-3a8a-441d-abc5-9ab7614315e1
+
+Clone
+
+https://github.com/user-attachments/assets/66a47e00-8b80-4525-9dc3-09f5e086054c
+
+
+
 1. Select a player to see their pals, select any pal in the list and click the Pal Tab.
    ![Select Player](./img/player-select.png)
    *Alternatively you can use the filter to find a pal by name, nickname, or Element type*
