@@ -73,15 +73,7 @@ https://github.com/user-attachments/assets/66a47e00-8b80-4525-9dc3-09f5e086054c
 
 ## Using Presets
 
-Palworld Save Pal comes with a few presets to help you get started. Presets are a collection of items that you can apply to players. A list of available presets can be found [here](https://github.com/oMaN-Rod/palworld-save-pal/wiki/Presets).
+Palworld Save Pal comes with a few presets to help you get started. Presets are a collection of items that you can apply to players. A list of available presets can be found [here](https://github.com/oMaN-Rod/palworld-save-pal/wiki/Presets). You can also build your own! Adding a new preset clones your existing inventory which can then be used across players and saves.
 
-To use a preset, follow these steps:
+https://github.com/user-attachments/assets/d44d26ab-e04c-43e1-ae8f-3ce828b53b2e
 
-1. On the Player edit page, select a preset fro the dropdown
-   ![Preset Select](./img/preset-select.png)
-2. Click the apply button to apply the preset to the player
-   ![Apply Preset](./img/apply-preset.png)
-3. Click the save button to save your changes
-   ![Save Changes](./img/save-changes.png)
-4. Head back to the file page and click the download button to download your updated save file
-   ![Download Button](./img/file-download.png)
