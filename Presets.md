@@ -1,4 +1,6 @@
-All items contained in these presets have been tested and are known to work.
+All items contained in these presets have been tested and are known to work. You can also create custom presets!
+
+https://github.com/user-attachments/assets/582344e7-d00b-4acd-a7a3-a08f92bbacbc
 
 ## Player Inventory
 
