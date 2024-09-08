@@ -2,8 +2,21 @@ To use Palworld Save Pal, follow these steps:
 
 ## Prepare your save files
 
-1. Create a zip file containing your save files, be sure to compress the save root directory. Your zip structure should look like this:
+1. **Make a copy** of your game directory, if playing local it should be located in `%localappdata%\Pal\Saved\SaveGames`, e.g.,  `C:\Users\O\AppData\Local\Pal\Saved\SaveGames`
+2. Remove the backup folder and any files except the `Level.sav` file in the root dir, keep the `Players` directory and your `Level.sav`, your folder should look like this:
+
+   ```plaintext
+   C144C9F06BF64BB4978913EC33508A65
+   ├── Players
+   │   ├── UUID1.sav
+   │   ├── UUID2.sav
+   │   └── ...
+   └── Level.sav
    ```
+
+3. Create a zip file containing your save files, be sure to compress the save root directory. Your zip structure should look like this:
+
+   ```plaintext
    C144C9F06BF64BB4978913EC33508A65.zip
    └── C144C9F06BF64BB4978913EC33508A65
        ├── Players
@@ -35,7 +48,6 @@ https://github.com/user-attachments/assets/bf23ca4a-3a8a-441d-abc5-9ab7614315e1
 Clone
 
 https://github.com/user-attachments/assets/66a47e00-8b80-4525-9dc3-09f5e086054c
-
 
 
 1. Select a player to see their pals, select any pal in the list and click the Pal Tab.
