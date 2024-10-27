@@ -1,4 +1,15 @@
+## tl;dr
+
 To use Palworld Save Pal, follow these steps:
+
+1. Copy the save
+2. Delete files keeping Level.sav and Players folder
+3. Zip it
+4. Load it in PSP
+5. Make your changes
+6. **Hit 'save all changes' button**
+7. **Go to the file page and download modified Level.sav**
+8. Move new modified Level.sav to original save folder.
 
 ## Prepare and Load your save files
 
