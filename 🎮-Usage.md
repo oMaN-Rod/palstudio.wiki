@@ -29,6 +29,12 @@ To use Palworld Save Pal, follow these steps:
 
 ## Prepare and Load your save files
 
+### Desktop
+
+No preparation needed, just browse to and open your `Level.sav` on Steam or your `container.index` on Gamepass. 
+
+> Note: When writing your save files (triggered by *Save* button on the *File* page) a copy of your save will be exported to `backups` directory in the same directory as `PSP.exe`.
+
 https://github.com/user-attachments/assets/b20976eb-3afc-443b-84df-527b52ca9e1c
 
 1. **Make a copy** of your game directory, if playing local it should be located in `%localappdata%\Pal\Saved\SaveGames`, e.g.,  `C:\Users\O\AppData\Local\Pal\Saved\SaveGames`
