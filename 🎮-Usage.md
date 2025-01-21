@@ -19,7 +19,7 @@ To use Palworld Save Pal, follow these steps:
 ### Web & Docker
 
 1. Copy the save
-2. Delete files keeping Level.sav and Players folder
+2. Delete files keeping Level.sav, LevelMeta.sav, and Players folder
 3. Zip it
 4. Load it in PSP
 5. Make your changes
