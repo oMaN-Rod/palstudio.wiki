@@ -2,6 +2,22 @@
 
 To use Palworld Save Pal, follow these steps:
 
+### Desktop
+
+1. Download and extract Palworld Save Pal, PSP (make sure you unblock the zip, as detailed [here](https://github.com/oMaN-Rod/palworld-save-pal/wiki/FAQ#cx_freeze-python-error-in-main-script)). If you've downloaded it via nexus/vortex, be aware that PSP is a standalone application and NOT an in-game mod.
+2. Open PSP and select steam or gamepass.
+3. Load save files:
+   1. *Steam*: navigate to your `Level.sav`, typically in `%localappdata%\Pal\Saved\SaveGames`
+   2. *Xbox*: navigate to your `container.index` file typically located in `%localappdata%\Packages\PocketpairInc.Palworld_ad4psfrxyesvt\SystemAppData\wgs`
+4. Edit save.
+5. Click the blue save file icon next to the player select after making changes.
+6. On the left side of PSP, go to the *Files* tab
+7. Click *Save*. This exports the save file. This will overwrite the `Level.sav` (or gamepass equivalent) in the game's save folder
+8. Boot Palworld, your edited save should now load
+9. If it doesn't load, or you receive any errors at all during the process, join the [discord](https://discord.gg/YWZFPy9G8J) (fastest way to get help) or start a [thread here](https://github.com/oMaN-Rod/palworld-save-pal/discussions).
+
+### Web & Docker
+
 1. Copy the save
 2. Delete files keeping Level.sav and Players folder
 3. Zip it
