@@ -1,3 +1,5 @@
+> Tip: If the videos do not load, refresh your page.
+
 ## tl;dr
 
 To use Palworld Save Pal, follow these steps:
